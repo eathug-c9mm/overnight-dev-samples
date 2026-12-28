@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overnight Dev — small, fixed-scope software while you sleep</title>
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#8b949e;--acc:#f0b429;--ok:#3fb950;--line:#30363d}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 22px 64px}
+  .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--acc);font-weight:700}
+  h1{font-size:42px;line-height:1.12;margin:10px 0 14px;letter-spacing:-.02em}
+  h1 span{color:var(--acc)}
+  .lede{color:var(--dim);font-size:18px;max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:30px 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .card h3{margin:0 0 4px;font-size:16px}
+  .price{font-size:26px;font-weight:800;color:var(--ok);margin:6px 0}
+  .card p{margin:0;color:var(--dim);font-size:14px}
+  h2{font-size:22px;margin:36px 0 10px}
+  ol,ul{margin:0;padding-left:20px;color:var(--dim)}
+  li{margin:6px 0}
+  code{background:#1f2630;border:1px solid var(--line);padding:1px 6px;border-radius:6px;font-size:13px;color:#79c0ff}
+  .proof{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--ok);border-radius:10px;padding:14px 16px;margin:14px 0}
+  .proof b{color:var(--ink)}
+  .cta{display:inline-block;margin-top:18px;background:var(--acc);color:#111;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:10px}
+  .foot{margin-top:34px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Overnight Dev · fixed scope · fixed price</div>
+  <h1>Small bugs fixed and small tools shipped <span>while you sleep.</span></h1>
+  <p class="lede">Send a link, a stack trace, or a messy spreadsheet. You get back a working fix or tool with a test run you can verify — or you don't pay.</p>
+
+  <div class="grid">
+    <div class="card"><h3>Bug fix + regression test</h3><div class="price">$30</div><p>One reproducible bug. Patch + test that fails before / passes after. 24h.</p></div>
+    <div class="card"><h3>Scraper → CSV / JSON</h3><div class="price">$40</div><p>Paginated list to clean CSV/JSON, retries, dedupe, polite delay. 24–48h.</p></div>
+    <div class="card"><h3>Spreadsheet clean-up</h3><div class="price">$35</div><p>Messy CSV/Excel → tidy rows, rejected-rows log, report.xlsx with totals. 24h.</p></div>
+    <div class="card"><h3>Landing page / static site</h3><div class="price">$50</div><p>One responsive page, no tracking, deploy-ready HTML. 48h.</p></div>
+  </div>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>You send the task, link, or sample file — with your budget or ask for a quote.</li>
+    <li>I reply with a fixed price, a deadline, and a one-line acceptance test.</li>
+    <li>I send a screenshot / test output of the working result before full source.</li>
+    <li>You pay on acceptance (platform escrow / PayPal / USDC). Source is yours, MIT.</li>
+  </ol>
+
+  <h2>Proof, not promises</h2>
+  <div class="proof"><b>Money bug fix sample:</b> 6 tests — <code>3 fail → 6 pass</code> (parse "(12.30)" as negative, round 1.005 → 1.01, allocate cents without losing any).</div>
+  <div class="proof"><b>Scraper sample:</b> 3 pytest tests pass; live run pulled <code>20 rows / 2 pages</code> into CSV with retry + dedupe.</div>
+  <div class="proof"><b>Data clean-up sample:</b> 3 pytest tests pass; 6 messy rows → 3 clean + 3 rejected with reasons, report.xlsx generated.</div>
+
+  <a class="cta" href="https://github.com/eathug-c9mm">See the code on GitHub →</a>
+
+  <div class="foot">Contact: GitHub <a href="https://github.com/eathug-c9mm" style="color:var(--ink)">@eathug-c9mm</a> · Reddit <a href="https://www.reddit.com/user/Jos_celil" style="color:var(--ink)">u/Jos_celil</a><br>Small jobs only. No crypto “tasks”, no upfront fees, no account access needed.</div>
+</div>
+</body>
+</html>

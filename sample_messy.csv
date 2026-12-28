@@ -1,0 +1,7 @@
+ name , EMAIL ,joined, amount ,Status
+Alice ， alice@example.com ,2026-11-03,"$1,234.50", PAID
+Bob,BOB@Example.com, 03/12/2026 ,"(1,000.00)",paid
+alice@example.com,alice@example.com,2026-11-03,"$1,234.50",paid
+Carol,carol@example,Nov 20, 2026,"$99.90",open
+Dave,dave@example.com,2026-12-01,abc,open
+Eve,eve@example.com,2026-12-02," $1,200 ",pending

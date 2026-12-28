@@ -2,11 +2,13 @@
 
 Small, fixed-scope software delivered with proof (tests + run output).
 
+![test evidence](evidence_board.png)
+
 | Sample | What it proves |
 |---|---|
 | `scraper.py` + `test_scraper.py` | Paginated scraper with retries, dedupe, CSV/JSON output |
-| `clean_data.py` + `test_clean_data.py` + `sample_messy.csv` | Messy CSV -> clean rows + rejected log + Excel/Markdown report |
-| `money.js` / `money.buggy.js` + `money.test.js` + `money_fix.patch` | Bug vs fix: `3 fail -> 6 pass` |
+| `clean_data.py` + `test_clean_data.py` + `sample_messy.csv` | Messy CSV → clean rows + rejected log + Excel/Markdown report |
+| `money.js` / `money.buggy.js` + `money.test.js` + `money_fix.patch` | Bug vs fix: `3 fail → 6 pass` |
 | `index.html` | One-page static landing site |
 
 ## Run
@@ -26,7 +28,7 @@ node --test money.test.js
 
 ## Fixed prices
 - Bug fix + regression test — $30 (24h)
-- Scraper -> CSV/JSON — $40 (24–48h)
+- Scraper → CSV/JSON — $40 (24–48h)
 - Spreadsheet clean-up + report — $35 (24h)
 - Landing page / static site — $50 (48h)
 
